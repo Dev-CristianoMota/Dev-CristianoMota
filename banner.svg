@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 220" width="854" height="220" role="img" aria-label="Cristiano Faria Mota - Desenvolvedor Full-Stack, Web Developer, Salesforce Developer">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="250" y1="-100" x2="650" y2="300">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="0.5" stop-color="#02073A"/>
+      <stop offset="1" stop-color="#030D73"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" d="M0 0H854V180C720 145 590 150 427 180S140 215 0 180Z">
+    <animate attributeName="d" dur="14s" repeatCount="indefinite" values="M0 0H854V180C720 145 590 150 427 180S140 215 0 180Z;M0 0H854V180C720 215 590 210 427 180S140 145 0 180Z;M0 0H854V180C720 145 590 150 427 180S140 215 0 180Z"/>
+  </path>
+  <g fill="#FFFFFF" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="427" y="74" font-size="40" font-weight="700">Cristiano Faria Mota</text>
+    <text x="427" y="115" font-size="17">Desenvolvedor Full-Stack | Web Developer | Salesforce Developer</text>
+  </g>
+</svg>
